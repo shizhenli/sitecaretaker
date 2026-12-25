@@ -1,0 +1,36 @@
+{
+  "slug": "sitecaretaker",
+  "siteId": "G12-sitecaretaker",
+  "brandName": "SiteCaretaker",
+  "tagline": "Scoped WordPress Build, Care & Speed Audits",
+  "niche": "small service businesses planning or maintaining WordPress",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/sitecaretaker",
+  "ga4MeasurementId": "",
+  "productName": "Scoped WordPress Care & Performance Review",
+  "productShortName": "WordPress Care & Review",
+  "productPriceUsd": 59,
+  "checkoutUrl": "mailto:lshizhen56@gmail.com?subject=WordPress%20Scoped%20Service%20Inquiry",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": true,
+  "designVariant": "architect-slate",
+  "heroImage": "/images/sitecaretaker-hero.jpg",
+  "guideSlugs": [
+    "wordpress-care-plan-scope-checklist",
+    "wordpress-launch-speed-audit-guide"
+  ],
+  "tools": [
+    "/tools/wp-scope-estimator/",
+    "/tools/care-plan-sizer/",
+    "/tools/page-weight-budget/",
+    "/tools/launch-qa-scorer/"
+  ],
+  "theme": {
+    "bg": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "ink": "#0F172A",
+    "accent": "#0284C7",
+    "accent_soft": "#E0F2FE",
+    "secondary": "#334155"
+  }
+}

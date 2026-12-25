@@ -1,0 +1,1974 @@
+{
+  "slug": "sitecaretaker",
+  "siteId": "G12-sitecaretaker",
+  "brandName": "SiteCaretaker",
+  "designVariant": "architect-slate",
+  "tagline": "Scoped WordPress Build, Care & Speed Audits",
+  "siteUrl": "https://sitecaretaker.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 59,
+  "checkoutUrl": "mailto:lshizhen56@gmail.com?subject=WordPress%20Scoped%20Service%20Inquiry",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Scoped WordPress Care & Performance Review",
+  "productShortName": "WordPress Care & Review",
+  "serviceOnly": true,
+  "niche": "small service businesses planning or maintaining WordPress",
+  "hero": {
+    "eyebrow": "Scoped WordPress care, builds and speed audits",
+    "titleHtml": "A WordPress site that stays maintained, fast and accountable — <em>with a written scope before any payment.</em>",
+    "lead": "SiteCaretaker helps small service businesses build, maintain and speed up WordPress without surprise renewals. Choose month-to-month care from $59, a one-time $99 speed review or a build from $799. Every job starts with a written scope confirmed by email — no Creem checkout and no instant download pack.",
+    "primaryCta": "Try the free scope estimator",
+    "secondaryCta": "Email a scoped inquiry",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Written scope before payment",
+      "No auto-renewal or instant download pack"
+    ],
+    "chip": "For small service businesses on WordPress",
+    "badgeLabel": "Care plans from",
+    "badgeValue": "$59",
+    "badgeNote": "/month · written scope · no auto-renewal",
+    "heroAlt": "WordPress dashboard, written scope document and page speed report on a service business desk"
+  },
+  "seo": {
+    "homeTitle": "WordPress Care Plans, Builds & Speed Audits | SiteCaretaker",
+    "homeDescription": "Scoped WordPress services for small service businesses: month-to-month care from $59, a $99 speed review and a build from $799. Written scope before payment, no auto-renewal and no instant download pack.",
+    "proKitTitle": "Scoped WordPress Care, Builds & Speed Audits — SiteCaretaker",
+    "proKitDescription": "Request a scoped WordPress care plan, speed review or small business build. Prices start at $59/month for care, $99 for a speed review and $799 for a build. Written scope confirmed by email before payment; no auto-renewal and no Creem instant download.",
+    "guidesTitle": "WordPress Care Plan & Launch Speed Guides | SiteCaretaker",
+    "guidesDescription": "Practical guides for small service businesses: what a WordPress care plan should cover, how to scope a build, and how to audit page weight, LCP and launch QA before going live."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to keep WordPress healthy",
+    "title": "From “I think the site is fine” to a documented care plan.",
+    "lead": "Most small service sites are built once and then left alone until something breaks. SiteCaretaker separates the work into clear scopes — care, a speed review or a full build — so you know what is included, what it costs and when payment is due.",
+    "beforeTag": "Before SiteCaretaker",
+    "beforeTitle": "Mystery updates, surprise invoices, no record.",
+    "beforeLead": "Plugins update whenever someone remembers, backups are untested, and the last developer left with the only notes. When the site slows down, nobody can say which page or plugin is responsible.",
+    "beforeItems": [
+      "Updates happen in a panic after a warning email or a broken page.",
+      "Backups sit on the same server and have never been restored once.",
+      "Speed problems are guessed at instead of measured page by page.",
+      "No written scope, so every small request turns into a vague invoice."
+    ],
+    "afterTag": "With SiteCaretaker",
+    "afterTitle": "Scoped, scheduled, documented.",
+    "afterLead": "You get a written scope with tasks, hours, deliverables and a fixed fee before work begins. Care is billed month to month with no automatic renewal, and every speed review ends with a plain-English report.",
+    "afterItems": [
+      "A written scope that lists what is included, excluded and when it is due.",
+      "A monthly care schedule for updates, backups, security and support hours.",
+      "A page-speed budget that names the heaviest assets and the LCP bottleneck.",
+      "A launch QA scorecard with evidence for every critical check."
+    ]
+  },
+  "deliverables": {
+    "head": "What you receive after the written scope is confirmed",
+    "badges": [
+      "Written scope first",
+      "Month-to-month care",
+      "No instant download pack"
+    ],
+    "items": [
+      {
+        "icon": "PDF",
+        "title": "Written Scope & Fixed Quote",
+        "description": "A short document covering pages, tasks, hours, timeline, exclusions and the exact fee. Nothing is payable until you approve it by email.",
+        "file": "by email"
+      },
+      {
+        "icon": "XLSX",
+        "title": "Care Plan Schedule",
+        "description": "A monthly task calendar for updates, backups, security checks, uptime review and support hours, with a clear owner on every line.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "PDF",
+        "title": "Speed Review Report",
+        "description": "Page weight, LCP, request count and the three fixes that matter most, written for a business owner rather than a developer.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Launch QA Checklist",
+        "description": "A weighted pre-launch checklist covering forms, SEO, redirects, analytics, accessibility and backups before the site goes public.",
+        "file": ".pdf"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "How the work is packaged",
+    "title": "See the worksheets behind every scope.",
+    "lead": "These are the four working tabs used to size and track a SiteCaretaker engagement. The free estimators mirror the same logic; the client workspace is shared as an editable spreadsheet after the written scope is agreed.",
+    "sideEyebrow": "Client workspace",
+    "sideTitle": "One scope, one schedule, one scorecard.",
+    "sideLead": "The scope tab turns hours into a fixed fee, the care tab schedules the month, the speed tab sets the page budget and the QA tab decides whether launch can proceed.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "working tabs in the client workspace"
+      },
+      {
+        "value": "0",
+        "label": "automatic renewals or surprise charges"
+      }
+    ],
+    "caption": "The workspace is shared as an editable spreadsheet after the scope is agreed. There is no Creem checkout and no instant download package.",
+    "imageAlt": "Illustrated preview of the SiteCaretaker scope, care, speed and launch QA worksheets",
+    "tabs": [
+      {
+        "key": "scope",
+        "label": "Scope & Estimate",
+        "sheetTitle": "Scope_Estimate.xlsx · Service business rebuild · Draft",
+        "columns": [
+          "Workstream",
+          "Hours",
+          "Rate",
+          "Budget",
+          "Status"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Discovery & sitemap",
+            "6",
+            "$95",
+            "$570",
+            "Approved"
+          ],
+          [
+            "Page design & build",
+            "18",
+            "$95",
+            "$1,710",
+            "Approved"
+          ],
+          [
+            "Content migration",
+            "5",
+            "$95",
+            "$475",
+            "Quoted"
+          ],
+          [
+            "Forms & integrations",
+            "4",
+            "$95",
+            "$380",
+            "Quoted"
+          ]
+        ],
+        "highlight": [
+          "Draft scope",
+          "33 h",
+          "—",
+          "$3,135",
+          "Draft v2"
+        ],
+        "footer": "The written scope converts this draft into a fixed fee; hours and rates are shown before any payment is requested.",
+        "pill": "$3,135 draft scope"
+      },
+      {
+        "key": "care",
+        "label": "Care Plan",
+        "sheetTitle": "Care_Plan.xlsx · Monthly schedule · Core plan",
+        "columns": [
+          "Task",
+          "Frequency",
+          "Hours",
+          "Owner",
+          "Included"
+        ],
+        "numericCols": [
+          2
+        ],
+        "rows": [
+          [
+            "Core & plugin updates",
+            "Weekly",
+            "1.2",
+            "Care team",
+            "Yes"
+          ],
+          [
+            "Backup + restore test",
+            "Monthly",
+            "0.5",
+            "Care team",
+            "Yes"
+          ],
+          [
+            "Security scan & login review",
+            "Weekly",
+            "0.4",
+            "Care team",
+            "Yes"
+          ],
+          [
+            "Monthly health report",
+            "Monthly",
+            "0.4",
+            "Care team",
+            "Yes"
+          ]
+        ],
+        "highlight": [
+          "Monthly total",
+          "4 tasks",
+          "2.5 h",
+          "$59 base",
+          "No auto-renewal"
+        ],
+        "footer": "Hours above the base plan are quoted in the written scope before extra work is scheduled.",
+        "pill": "2.5 h · $59 base"
+      },
+      {
+        "key": "speed",
+        "label": "Speed Budget",
+        "sheetTitle": "Speed_Budget.xlsx · Home page · Mobile 4G",
+        "columns": [
+          "Asset",
+          "Weight",
+          "LCP share",
+          "Target",
+          "Status"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Hero image",
+            "240 KB",
+            "1.4 s",
+            "< 2.5 s",
+            "Within"
+          ],
+          [
+            "Other images",
+            "860 KB",
+            "0.4 s",
+            "< 900 KB",
+            "Trim"
+          ],
+          [
+            "Scripts",
+            "310 KB",
+            "0.5 s",
+            "< 300 KB",
+            "Trim"
+          ],
+          [
+            "CSS + fonts",
+            "210 KB",
+            "0.2 s",
+            "< 200 KB",
+            "Watch"
+          ]
+        ],
+        "highlight": [
+          "Home page",
+          "1,620 KB",
+          "2.5 s",
+          "Budget 2.5 s",
+          "Borderline"
+        ],
+        "footer": "Weights are transfer sizes; the LCP estimate uses a 4G connection and 450 ms server response.",
+        "pill": "1,620 KB · 2.5 s LCP"
+      },
+      {
+        "key": "qa",
+        "label": "Launch QA",
+        "sheetTitle": "Launch_QA.xlsx · Pre-launch scorecard",
+        "columns": [
+          "Check",
+          "Weight",
+          "Owner",
+          "Evidence",
+          "Status"
+        ],
+        "numericCols": [
+          1
+        ],
+        "rows": [
+          [
+            "Forms tested end to end",
+            "12",
+            "Owner",
+            "2 test submissions",
+            "Pass"
+          ],
+          [
+            "SSL & HTTPS redirects",
+            "10",
+            "Developer",
+            "Padlock + 301 map",
+            "Pass"
+          ],
+          [
+            "Backups restored once",
+            "10",
+            "Care team",
+            "Restore log",
+            "Open"
+          ],
+          [
+            "Core Web Vitals checked",
+            "12",
+            "Developer",
+            "Mobile report",
+            "Open"
+          ]
+        ],
+        "highlight": [
+          "Readiness",
+          "78%",
+          "2 open gaps",
+          "3 owners",
+          "Hold launch"
+        ],
+        "footer": "A launch is scheduled only when critical checks are complete or the remaining risk is accepted in writing.",
+        "pill": "78% ready"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Is SiteCaretaker a one-time download or a service?",
+      "a": "It is a scoped service, not a digital download pack. There is no Creem checkout and no instant download link on this site. You email the details of your WordPress site, we reply with a written scope covering tasks, hours, timeline and fee, and work begins only after you confirm that scope."
+    },
+    {
+      "q": "How do the $59, $99 and $799 prices work?",
+      "a": "$59/month is the starting care plan, billed monthly after a written scope and never renewed automatically. $99 is a one-time speed review that ends with a written report. $799 is the starting price for a small WordPress build; the final fixed fee is confirmed in writing before any payment."
+    },
+    {
+      "q": "Do you automatically charge my card every month?",
+      "a": "No. Care is invoiced month to month against a written scope, and payments are arranged by email. There is no stored card, no subscription checkout and no automatic renewal. If you want to pause or stop care, reply to the latest invoice email before the next month starts."
+    },
+    {
+      "q": "What does the $99 speed review include?",
+      "a": "You send the URL and the pages that matter most. We measure page weight, LCP, request count and the main third-party bottlenecks, then return a short report with the three highest-impact fixes and an estimate of the work if you want us to implement them."
+    },
+    {
+      "q": "How do I start an inquiry and how fast is the reply?",
+      "a": "Email lshizhen56@gmail.com with the site URL, what the business does, the pages you need and any deadline. We reply with questions or a written scope, usually within two business days. Nothing is payable until the scope is confirmed in writing."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple scoped pricing",
+    "title": "Three services. One written scope before payment.",
+    "lead": "Start with the free estimators to size the work. When you are ready, email us and we will confirm the exact scope, fee and schedule in writing. Care is month to month with no automatic renewal, and there is no instant download pack.",
+    "cardEyebrow": "SiteCaretaker scoped services",
+    "cardTitle": "Care from $59/month, speed review $99, build from $799.",
+    "cardLead": "Every engagement is quoted in writing by email. Choose the care plan, a focused speed review or a small site build; nothing is charged until you approve the scope.",
+    "note": "Written scope before payment. No auto-renewal. No Creem checkout and no instant download package.",
+    "features": [
+      "Care plan from $59/month, billed month to month with no auto-renewal",
+      "One-time speed review for $99 with a written report and fix priorities",
+      "Small WordPress build from $799 with fixed scope and content migration",
+      "Written scope by email covering tasks, hours, timeline, exclusions and fee",
+      "Monthly update, backup, security and support schedule for care clients",
+      "No stored card, no subscription checkout and no instant download pack"
+    ],
+    "cta": "Request a Scoped Quote",
+    "guarantee": "Payment is due only after you confirm the written scope by email. Care is not renewed automatically; stop or pause before the next billing month."
+  },
+  "proKit": {
+    "breadcrumb": "Scoped WordPress Services",
+    "heroEyebrow": "SiteCaretaker scoped WordPress services",
+    "heroTitle": "Get a clear scope before anyone touches your WordPress site.",
+    "heroLead": "Email the site details and we will reply with a written scope for care, a speed review or a small build. Prices start at $59/month, $99 and $799. There is no Creem checkout, no instant download pack and no automatic renewal.",
+    "pills": [
+      "Written scope first",
+      "Month-to-month care",
+      "Email inquiry"
+    ],
+    "note": "No automatic renewal. No Creem instant download. Payment only after written scope confirmation.",
+    "cta": "Request a Scoped Quote",
+    "previewBtn": "See the working tabs",
+    "previewEyebrow": "Inside a SiteCaretaker engagement",
+    "previewTitle": "The worksheets behind the scope.",
+    "previewLead": "These four tabs show how a scope becomes a schedule: estimated hours, monthly care tasks, a page speed budget and a launch QA scorecard.",
+    "stepsEyebrow": "How the engagement works",
+    "stepsTitle": "Three steps from email to scheduled work.",
+    "stepsLead": "No checkout button and no template download. The process is a short written scope, a clear fee and a calendar slot.",
+    "steps": [
+      {
+        "title": "Send the site details",
+        "description": "Email the URL, business type, pages, plugins you rely on and any deadline. A short list is enough to start."
+      },
+      {
+        "title": "Approve the written scope",
+        "description": "You receive tasks, hours, deliverables, exclusions, timeline and a fixed fee by email. Payment is arranged only after you confirm."
+      },
+      {
+        "title": "Work is scheduled and reported",
+        "description": "Care work follows the monthly schedule, the speed review ends with a report, and the build follows the launch QA checklist."
+      }
+    ],
+    "deliverablesEyebrow": "What is included",
+    "deliverablesTitle": "Each service has a defined handoff.",
+    "deliverablesLead": "The exact deliverables are written into your scope. Care clients get a monthly schedule, speed review clients get a report, and build clients get the launch checklist and handover notes.",
+    "compareEyebrow": "Free tools vs scoped service",
+    "compareTitle": "Free calculators size the work. The service does it with a written scope.",
+    "compareLead": "Use the free estimators to check the numbers yourself. If you want the work done, the engagement is confirmed by email before any payment.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Scoped service"
+    ],
+    "compareRows": [
+      [
+        "Care plan sizing",
+        "Estimate monthly care hours and fee",
+        "Month-to-month care plan from $59 after written scope"
+      ],
+      [
+        "Speed review",
+        "Estimate page weight and LCP budget",
+        "One-time $99 review with a written fix report"
+      ],
+      [
+        "Site build",
+        "Estimate pages, hours and budget",
+        "Fixed-fee build from $799 confirmed in writing"
+      ],
+      [
+        "Launch checks",
+        "Score readiness with the QA checklist",
+        "Pre-launch QA run with evidence per check"
+      ],
+      [
+        "Backups and updates",
+        "Not included",
+        "Scheduled in the monthly care plan"
+      ],
+      [
+        "Payment terms",
+        "Free, no sign-up",
+        "Written scope first, no auto-renewal, no instant download"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "From $59/month care · $99 review · $799 build"
+      ]
+    ],
+    "faqEyebrow": "Service questions",
+    "faqTitle": "A few things clients ask before emailing.",
+    "faqs": [
+      {
+        "q": "How do I pay if there is no checkout?",
+        "a": "After the written scope is confirmed by email, we send an invoice with the agreed fee and payment instructions. No card details are collected on this site, there is no Creem checkout and no automatic renewal."
+      },
+      {
+        "q": "Is the $59 care fee fixed every month?",
+        "a": "The $59 is the starting monthly rate for the base care plan. If your site needs more support hours, plugin work or e-commerce care, the higher monthly fee is stated in the written scope before work begins. The fee does not increase automatically."
+      },
+      {
+        "q": "Can I stop care without a cancellation fee?",
+        "a": "Yes. Care is month to month after the written scope. Reply to the invoice email before the next month starts to pause or stop; no automatic renewal runs in the background."
+      },
+      {
+        "q": "What is the difference between the $99 speed review and ongoing care?",
+        "a": "The $99 speed review is a one-time diagnostic with a written report and prioritized fixes. Care is the ongoing monthly schedule for updates, backups, security and small support tasks. You can start with a review and move to care later if it makes sense."
+      },
+      {
+        "q": "Do you work with WordPress sites built by someone else?",
+        "a": "Yes. Send the URL and the login or a staging copy if available. The scope will list what we can verify from outside, what needs admin access, and which plugins or themes may need to be replaced before work starts."
+      }
+    ],
+    "buyTitle": "Request a scoped WordPress service",
+    "buyLead": "Send the site URL and what you need. You will get a written scope with tasks, hours, fee and timeline before any payment is due. The $59 figure is the starting monthly care rate; it is not an instant download or an automatic subscription.",
+    "buyBullets": [
+      "Care from $59/month, reviewed month to month with no auto-renewal",
+      "One-time $99 speed review with a written report",
+      "Build from $799 with fixed scope and launch QA",
+      "Written scope by email before payment; no instant download pack"
+    ],
+    "buyKicker": "Written scope first",
+    "buyMicro": "Email inquiry · No Creem checkout · No auto-renewal"
+  },
+  "tools": [
+    {
+      "slug": "wp-scope-estimator",
+      "name": "WordPress Site Scope & Budget Estimator",
+      "navLabel": "Scope Estimator",
+      "navHint": "Pages, hours and project budget",
+      "cardTitle": "WordPress Site Scope & Budget Estimator",
+      "cardDescription": "Turn pages, project type, migration and integrations into a realistic build budget and year-one care estimate.",
+      "cardCta": "Estimate a build",
+      "icon": "gauge",
+      "seoTitle": "WordPress Site Scope & Budget Estimator (Free) | SiteCaretaker",
+      "seoDescription": "Free WordPress project estimator: enter pages, project type, migration, copywriting, integrations and rush timing to see build hours, a build budget and year-one care cost.",
+      "eyebrow": "Free scoping tool",
+      "heroTitle": "WordPress Site Scope & Budget Estimator",
+      "heroLead": "Turn a page list into build hours, a realistic budget and a year-one care number before you ask for quotes.",
+      "metaPills": [
+        "No sign-up",
+        "Scoped service estimate",
+        "Works on mobile"
+      ],
+      "intro": "A WordPress quote goes wrong when the page count is the only thing discussed. This estimator adds project type, content migration, copywriting, integrations and rush timing to the page list, then shows build hours, a build budget and a year-one care figure. Use it to test a proposal or to prepare a clear brief before emailing for a written scope.",
+      "formulaTitle": "How the scope estimate is built",
+      "formulaLead": "The model starts with page volume, adds workstream hours, applies a rush factor and converts hours into a build budget. Care is estimated separately from the page count and project type.",
+      "formulas": [
+        {
+          "label": "Base build hours",
+          "code": "Pages × 1.6 + Type hours + Migration + Copywriting + (Integrations × 1.5)",
+          "note": "Type hours are 6 for a template build, 18 for custom layouts and 28 for a WooCommerce store."
+        },
+        {
+          "label": "Rush-adjusted hours",
+          "code": "Base build hours × 1.15 when rush scheduling is checked",
+          "note": "Rush work is weekend or shortened-calendar work, not a discount for speed."
+        },
+        {
+          "label": "Build budget",
+          "code": "Max($799, Round up to the next $50 of Hours × Hourly rate)",
+          "note": "$799 is the minimum engagement for a small WordPress build; the final fixed fee is in the written scope."
+        },
+        {
+          "label": "Year-one budget",
+          "code": "Build budget + Monthly care × Care months",
+          "note": "Care starts at $59/month and is billed month to month with no automatic renewal."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Page build hours",
+            "9 pages × 1.6",
+            "14.4 h"
+          ],
+          [
+            "Project type hours",
+            "Custom page layouts",
+            "18.0 h"
+          ],
+          [
+            "Content migration",
+            "Existing content moved",
+            "6.0 h"
+          ],
+          [
+            "Integrations",
+            "3 × 1.5 h",
+            "4.5 h"
+          ],
+          [
+            "Total build hours",
+            "14.4 + 18.0 + 6.0 + 4.5",
+            "42.9 h"
+          ],
+          [
+            "Build budget",
+            "42.9 × $95 = $4,075.50, rounded up to $50",
+            "$4,100"
+          ],
+          [
+            "Monthly care",
+            "$59 base; 9 pages and custom build",
+            "$59.00"
+          ],
+          [
+            "Year-one budget",
+            "$4,100 + 12 × $59",
+            "$4,808"
+          ]
+        ]
+      },
+      "howToTitle": "How to use the estimator before requesting a scope",
+      "steps": [
+        "List every page that must exist at launch, including legal, contact and thank-you pages. Leave future blog categories out of phase one.",
+        "Choose the project type that matches the real design work: a template with brand refresh, custom page layouts or a WooCommerce store.",
+        "Check content migration only if existing text, images and downloads are moving, and check copywriting only if you need new text written.",
+        "Count integrations such as forms, booking, payments, email marketing or a CRM. Each one needs setup and testing time.",
+        "Use your real hourly budget or the default rate, then compare the year-one number with the care plan you expect to need."
+      ],
+      "notes": [
+        {
+          "heading": "Page count is not the whole scope",
+          "body": "A ten-page brochure site can be simpler than a five-page site with a booking engine, a member login and a CRM handoff. That is why the estimator separates page hours from integrations and project type. When you request a written scope, send the same list you entered here: pages, type, migration, copywriting, integrations and deadline. It makes the reply faster and the fee less likely to change later."
+        },
+        {
+          "heading": "Why the build minimum exists",
+          "body": "A small build still needs discovery, hosting setup, theme configuration, forms, SEO basics, testing and handover. The $799 minimum keeps the scope honest for both sides. If your estimate lands below it, the written scope will explain which launch tasks fill the difference rather than pretending a full build takes ten hours."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does the estimate include hosting and plugins?",
+          "a": "No. Hosting fees, premium theme or plugin licences and payment gateway fees are third-party costs and are listed separately in the written scope. The estimate covers planning, build, migration, integrations and the initial launch checks."
+        },
+        {
+          "q": "Why does the monthly care number change?",
+          "a": "Care starts at $59/month for a basic site. A site with more than 12 pages adds $29 and a WooCommerce store adds $49 in this estimate because updates, testing and restore checks take longer. The final care fee is confirmed in the written scope."
+        },
+        {
+          "q": "Is the build budget a final quote?",
+          "a": "It is a planning estimate, not a binding quote. The final fixed fee depends on the pages, plugins, migration quality and integrations we can verify. You receive those details in a written scope by email before any payment is requested."
+        }
+      ],
+      "calc": {
+        "title": "WordPress Site Scope & Budget Estimator",
+        "subtitle": "Pages, project type and integrations to build hours and year-one budget.",
+        "kicker": "Project scope",
+        "note": "Planning estimate only. A fixed fee and timeline are confirmed in a written scope by email before payment.",
+        "presets": [
+          {
+            "key": "service-rebuild",
+            "label": "Service site rebuild",
+            "values": {
+              "pages": 9,
+              "projectType": "custom",
+              "migration": true,
+              "copywriting": false,
+              "integrations": 3,
+              "hourlyRate": 95,
+              "rush": false,
+              "careMonths": 12
+            }
+          },
+          {
+            "key": "woo-store-launch",
+            "label": "WooCommerce store launch",
+            "values": {
+              "pages": 14,
+              "projectType": "store",
+              "migration": true,
+              "copywriting": true,
+              "integrations": 6,
+              "hourlyRate": 95,
+              "rush": true,
+              "careMonths": 12
+            }
+          },
+          {
+            "key": "template-refresh",
+            "label": "Template refresh",
+            "values": {
+              "pages": 6,
+              "projectType": "template",
+              "migration": false,
+              "copywriting": true,
+              "integrations": 1,
+              "hourlyRate": 80,
+              "rush": false,
+              "careMonths": 6
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "pages",
+            "label": "Pages at launch",
+            "type": "number",
+            "default": 9,
+            "min": 1,
+            "max": 80,
+            "step": 1,
+            "hint": "Count every page that must exist on launch day"
+          },
+          {
+            "key": "projectType",
+            "label": "Project type",
+            "type": "select",
+            "default": "custom",
+            "options": [
+              {
+                "value": "template",
+                "label": "Template + brand refresh (6 h base)"
+              },
+              {
+                "value": "custom",
+                "label": "Custom page layouts (18 h base)"
+              },
+              {
+                "value": "store",
+                "label": "WooCommerce store (28 h base)"
+              }
+            ]
+          },
+          {
+            "key": "migration",
+            "label": "Migrate existing content",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Adds 6 hours for moving and checking existing pages."
+          },
+          {
+            "key": "copywriting",
+            "label": "Include copywriting",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Adds 8 hours for page copy, headings and calls to action."
+          },
+          {
+            "key": "integrations",
+            "label": "Integrations",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "hint": "Forms, booking, payments, email or CRM connections"
+          },
+          {
+            "key": "hourlyRate",
+            "label": "Planning rate",
+            "type": "number",
+            "default": 95,
+            "min": 40,
+            "step": 5,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "rush",
+            "label": "Rush scheduling",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Adds 15% to build hours for a shortened calendar."
+          },
+          {
+            "key": "careMonths",
+            "label": "Care months in year one",
+            "type": "number",
+            "default": 12,
+            "min": 0,
+            "max": 36,
+            "step": 1,
+            "hint": "Used only for the year-one budget line."
+          }
+        ],
+        "compute": "var pages=Math.max(1,Math.round(Number(v.pages)));var typeHoursMap={template:6,custom:18,store:28};var typeHours=typeHoursMap[v.projectType]||18;var baseHours=pages*1.6;var migrationHours=v.migration?6:0;var copyHours=v.copywriting?8:0;var integrationHours=Math.max(0,Number(v.integrations))*1.5;var rawHours=baseHours+typeHours+migrationHours+copyHours+integrationHours;var rushFactor=v.rush?1.15:1;var buildHours=rawHours*rushFactor;var rate=Math.max(40,Number(v.hourlyRate));var rawBuild=buildHours*rate;var buildPrice=Math.max(799,Math.ceil(rawBuild/50)*50);var careMonthly=Math.max(59,59+(pages>12?29:0)+(v.projectType==='store'?49:0));var months=Math.max(0,Math.round(Number(v.careMonths)));var yearOne=buildPrice+careMonthly*months;var deposit=buildPrice*0.5;var typeLabel=v.projectType==='store'?'WooCommerce store':(v.projectType==='template'?'template build with brand refresh':'custom page layouts');return {buildPrice:buildPrice,yearOneBudget:yearOne,buildHours:buildHours,careMonthly:careMonthly,baseHours:baseHours,typeHours:typeHours,migrationHours:migrationHours,copyHours:copyHours,integrationHours:integrationHours,rushHours:buildHours-rawHours,depositDue:deposit,projectTypeLabel:typeLabel};",
+        "results": [
+          {
+            "key": "buildPrice",
+            "label": "Estimated build budget",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Fixed fee confirmed in writing; starts at $799"
+          },
+          {
+            "key": "yearOneBudget",
+            "label": "Year-one budget",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Build plus care plan for the months entered"
+          },
+          {
+            "key": "buildHours",
+            "label": "Estimated build hours",
+            "format": "number",
+            "digits": 1,
+            "sub": "Includes rush factor and scope size"
+          },
+          {
+            "key": "careMonthly",
+            "label": "Suggested monthly care",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Starts at $59/month · no auto-renewal"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "baseHours",
+            "label": "Page build hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "typeHours",
+            "label": "Project type hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "migrationHours",
+            "label": "Migration hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "copyHours",
+            "label": "Copywriting hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "integrationHours",
+            "label": "Integration hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "rushHours",
+            "label": "Rush surcharge hours",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "depositDue",
+            "label": "Deposit if scheduled",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.pages > 15",
+            "level": "info",
+            "text": "More than 15 pages is usually a phased build. Split launch pages and phase two so the first launch stays on schedule."
+          },
+          {
+            "when": "v.copywriting",
+            "level": "info",
+            "text": "Copywriting adds 8 hours in this estimate. Confirm who supplies the text and how many revision rounds the written scope includes."
+          },
+          {
+            "when": "v.rush",
+            "level": "warn",
+            "text": "Rush scheduling adds 15% to build hours. Confirm the calendar slot in the written scope before paying a deposit."
+          },
+          {
+            "when": "m.buildPrice > 0",
+            "level": "ok",
+            "text": "This is a planning estimate. The fixed fee, page list and exclusions are confirmed in the written scope before any payment is requested."
+          }
+        ],
+        "copy": {
+          "title": "SITECARETAKER — WORDPRESS SCOPE ESTIMATE",
+          "lines": [
+            "Project type: {projectTypeLabel} · {pages} pages · migration: {migration} · copywriting: {copywriting}",
+            "Integrations: {integrations} · planning rate: {hourlyRate} · rush: {rush}",
+            "Estimated build hours: {buildHours} · monthly care estimate: {careMonthly}",
+            "Estimated build budget: {buildPrice} · deposit if scheduled: {depositDue}",
+            "Year-one budget with {careMonths} months of care: {yearOneBudget}"
+          ],
+          "footer": "Planning estimate only. Final scope, fixed fee and timeline are confirmed by email before payment; care is month to month with no auto-renewal."
+        }
+      }
+    },
+    {
+      "slug": "care-plan-sizer",
+      "name": "Monthly WordPress Care Plan Sizer",
+      "navLabel": "Care Plan Sizer",
+      "navHint": "Monthly hours and care fee",
+      "cardTitle": "Monthly WordPress Care Plan Sizer",
+      "cardDescription": "Estimate the monthly hours and fee for updates, backups, security, WooCommerce checks and support.",
+      "cardCta": "Size a care plan",
+      "icon": "clock",
+      "seoTitle": "Monthly WordPress Care Plan Sizer (Free) | SiteCaretaker",
+      "seoDescription": "Free WordPress care plan calculator: enter plugins, update frequency, backups, security checks, support hours and content edits to estimate monthly care hours and fee.",
+      "eyebrow": "Free care-plan tool",
+      "heroTitle": "Monthly WordPress Care Plan Sizer",
+      "heroLead": "Estimate the monthly hours behind a care plan and the fee that keeps the work sustainable.",
+      "metaPills": [
+        "No sign-up",
+        "Month-to-month estimate",
+        "Works on mobile"
+      ],
+      "intro": "A care plan is not one price for every site. A brochure site with eight plugins needs far less attention than a WooCommerce store with 24 plugins, daily backups and regular content edits. This sizer converts those inputs into monthly care hours, the hours above the base plan and a suggested monthly fee that starts at $59.",
+      "formulaTitle": "How the monthly care fee is sized",
+      "formulaLead": "Small task loads are added together, compared with the 1.5 base hours included in the $59 plan, and priced per extra hour. The result is an estimate for a written scope, not an automatic subscription.",
+      "formulas": [
+        {
+          "label": "Monthly care hours",
+          "code": "0.75 + (Plugins × 0.04) + (Update runs × 0.12) + Backup + Security + WooCommerce + (Support × 0.5) + (Edits × 0.15) + (Pages × 0.015)",
+          "note": "The base 0.75 h covers core checks, uptime review and reporting."
+        },
+        {
+          "label": "Extra hours",
+          "code": "Max(0, Care hours − 1.5)",
+          "note": "The $59 base plan includes 1.5 hours of routine care per month."
+        },
+        {
+          "label": "Monthly fee",
+          "code": "$59 + Extra hours × $28",
+          "note": "The fee is quoted in writing before work begins and is not renewed automatically."
+        },
+        {
+          "label": "Annual care budget",
+          "code": "Monthly fee × 12",
+          "note": "Useful when comparing care against the cost of a rebuild or a broken site."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Base care load",
+            "Core checks and reporting",
+            "0.75 h"
+          ],
+          [
+            "Plugin load",
+            "16 plugins × 0.04 h",
+            "0.64 h"
+          ],
+          [
+            "Update load",
+            "4 update runs × 0.12 h",
+            "0.48 h"
+          ],
+          [
+            "Backup and security",
+            "Daily backup 0.25 + scan 0.20",
+            "0.45 h"
+          ],
+          [
+            "Support and edits",
+            "1.5 h × 0.5 + 2 edits × 0.15",
+            "1.05 h"
+          ],
+          [
+            "Page load",
+            "12 pages × 0.015 h",
+            "0.18 h"
+          ],
+          [
+            "Total care hours",
+            "0.75 + 0.64 + 0.48 + 0.45 + 1.05 + 0.18",
+            "3.55 h"
+          ],
+          [
+            "Monthly fee",
+            "$59 + (3.55 − 1.5) × $28",
+            "$116.40"
+          ]
+        ]
+      },
+      "howToTitle": "How to size a care plan without underquoting it",
+      "steps": [
+        "Count the plugins that are actually active, not the ones installed and deactivated. Each active plugin adds update and compatibility risk.",
+        "Count how often updates are run each month. Weekly updates split across four visits cost more than one monthly batch.",
+        "Choose the backup frequency you really need. A daily backup with a tested restore is worth more than a backup that has never been opened.",
+        "Estimate support hours and content edits separately. Care should not become an unlimited design retainer at a fixed monthly price.",
+        "Compare the suggested fee with the base $59 plan, then put the task list, hours and exclusions into the written scope before billing."
+      ],
+      "notes": [
+        {
+          "heading": "What the base $59 plan should include",
+          "body": "The base fee covers a small, stable WordPress site: routine core and plugin updates, a backup with a periodic restore check, a security scan, uptime monitoring and a short monthly report. Anything beyond that, such as new landing pages, WooCommerce order testing or third-party integration fixes, is extra work and should appear as extra hours in the scope. Making the boundary clear protects both the site owner from surprise invoices and the caretaker from doing a redesign for the price of an oil change."
+        },
+        {
+          "heading": "No automatic renewal is a feature",
+          "body": "Month-to-month care with a written scope means you review the work before the next month is billed. If the site becomes quieter, you can reduce the plan. If a store grows, the scope can add hours. The sizer helps the conversation start with hours and tasks rather than a vague monthly price that gets renewed until someone notices."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why is the $59 plan not the final price for every site?",
+          "a": "$59 covers the base care load of 1.5 hours per month. More plugins, more update runs, daily backups with restore testing, WooCommerce checks, support hours and content edits add time. The final monthly fee is based on the hours in your written scope."
+        },
+        {
+          "q": "Does a care plan include new pages or redesigns?",
+          "a": "No. Care covers maintenance, monitoring, updates, backups, security and the support hours listed in the scope. New pages, redesigns and larger plugin projects are quoted as separate work with their own scope and fee."
+        },
+        {
+          "q": "Can I cancel or pause the care plan?",
+          "a": "Yes. Care is billed month to month and does not renew automatically. Reply to the invoice email before the next month starts to pause or stop. Work already completed in the current month remains payable."
+        }
+      ],
+      "calc": {
+        "title": "Monthly WordPress Care Plan Sizer",
+        "subtitle": "Plugins, updates, backups and support to monthly hours and fee.",
+        "kicker": "Care plan estimate",
+        "note": "Base plan is 1.5 hours for $59. Extra hours are priced at $28 each and confirmed in a written scope.",
+        "presets": [
+          {
+            "key": "small-service",
+            "label": "Small service site",
+            "values": {
+              "plugins": 16,
+              "updatesPerMonth": 4,
+              "backupStored": "daily",
+              "securityScan": true,
+              "woocommerce": false,
+              "supportHours": 1.5,
+              "sitePages": 12,
+              "contentEdits": 2
+            }
+          },
+          {
+            "key": "woo-store-care",
+            "label": "WooCommerce care",
+            "values": {
+              "plugins": 24,
+              "updatesPerMonth": 6,
+              "backupStored": "daily",
+              "securityScan": true,
+              "woocommerce": true,
+              "supportHours": 3,
+              "sitePages": 28,
+              "contentEdits": 5
+            }
+          },
+          {
+            "key": "basic-brochure",
+            "label": "Basic brochure site",
+            "values": {
+              "plugins": 8,
+              "updatesPerMonth": 2,
+              "backupStored": "weekly",
+              "securityScan": true,
+              "woocommerce": false,
+              "supportHours": 0.5,
+              "sitePages": 6,
+              "contentEdits": 1
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "plugins",
+            "label": "Active plugins",
+            "type": "number",
+            "default": 16,
+            "min": 1,
+            "max": 80,
+            "step": 1
+          },
+          {
+            "key": "updatesPerMonth",
+            "label": "Update runs per month",
+            "type": "number",
+            "default": 4,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "hint": "Weekly updates equal about four runs per month."
+          },
+          {
+            "key": "backupStored",
+            "label": "Backup cover",
+            "type": "select",
+            "default": "daily",
+            "options": [
+              {
+                "value": "none",
+                "label": "No backup included"
+              },
+              {
+                "value": "weekly",
+                "label": "Weekly backup"
+              },
+              {
+                "value": "daily",
+                "label": "Daily backup + restore test"
+              }
+            ]
+          },
+          {
+            "key": "securityScan",
+            "label": "Security scan and login review",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "woocommerce",
+            "label": "WooCommerce store",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Adds staging, order and payment gateway checks."
+          },
+          {
+            "key": "supportHours",
+            "label": "Support hours per month",
+            "type": "number",
+            "default": 1.5,
+            "min": 0,
+            "max": 20,
+            "step": 0.25,
+            "unit": "h"
+          },
+          {
+            "key": "sitePages",
+            "label": "Site pages",
+            "type": "number",
+            "default": 12,
+            "min": 1,
+            "max": 200,
+            "step": 1
+          },
+          {
+            "key": "contentEdits",
+            "label": "Content edits per month",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 30,
+            "step": 1
+          }
+        ],
+        "compute": "var plugins=Math.max(1,Math.round(Number(v.plugins)));var updates=Math.max(0,Number(v.updatesPerMonth));var backup=v.backupStored==='daily'?0.25:(v.backupStored==='weekly'?0.15:0);var sec=v.securityScan?0.2:0;var woo=v.woocommerce?0.6:0;var support=Math.max(0,Number(v.supportHours))*0.5;var edits=Math.max(0,Number(v.contentEdits))*0.15;var pages=Math.max(1,Number(v.sitePages))*0.015;var hours=0.75+plugins*0.04+updates*0.12+backup+sec+woo+support+edits+pages;var baseHours=1.5;var extraHours=Math.max(0,hours-baseHours);var monthlyFee=Math.max(59,59+extraHours*28);var annualFee=monthlyFee*12;var pluginsLoad=plugins*0.04;var updatesLoad=updates*0.12;var annualHours=hours*12;return {monthlyFee:monthlyFee,annualFee:annualFee,careHours:hours,extraHours:extraHours,baseFee:59,includedHours:baseHours,pluginsLoad:pluginsLoad,updatesLoad:updatesLoad,supportLoad:support,annualHours:annualHours};",
+        "results": [
+          {
+            "key": "monthlyFee",
+            "label": "Suggested monthly care fee",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Base $59 plus estimated extra hours"
+          },
+          {
+            "key": "annualFee",
+            "label": "Annual care budget",
+            "format": "currency",
+            "digits": 0,
+            "sub": "12 × monthly fee at current scope"
+          },
+          {
+            "key": "careHours",
+            "label": "Estimated care hours / month",
+            "format": "number",
+            "digits": 1,
+            "sub": "Updates, backups, security, edits and support"
+          },
+          {
+            "key": "extraHours",
+            "label": "Hours above base plan",
+            "format": "number",
+            "digits": 1,
+            "sub": "Base includes 1.5 hours per month"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "baseFee",
+            "label": "Base plan fee",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "includedHours",
+            "label": "Base hours included",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "pluginsLoad",
+            "label": "Plugin care load",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "updatesLoad",
+            "label": "Update run load",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "supportLoad",
+            "label": "Support hours load",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "annualHours",
+            "label": "Annual care hours",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.woocommerce",
+            "level": "warn",
+            "text": "A WooCommerce store needs staging and order testing. The written scope should list plugin updates, payment gateway checks and a restore test."
+          },
+          {
+            "when": "v.supportHours > 4",
+            "level": "info",
+            "text": "More than 4 support hours a month is a meaningful retainer. Split routine care from a separate block of project hours."
+          },
+          {
+            "when": "v.backupStored === 'none'",
+            "level": "warn",
+            "text": "No backup is selected. A care plan should include at least weekly backups and one tested restore before it is worth paying for."
+          },
+          {
+            "when": "m.monthlyFee >= 59",
+            "level": "ok",
+            "text": "Care is billed month to month after the written scope is confirmed. There is no automatic renewal."
+          }
+        ],
+        "copy": {
+          "title": "SITECARETAKER — CARE PLAN SIZE",
+          "lines": [
+            "Site: {sitePages} pages · {plugins} plugins · {updatesPerMonth} update runs per month",
+            "Cover: {backupStored} backup · security scan: {securityScan} · WooCommerce: {woocommerce}",
+            "Support: {supportHours} h/month · content edits: {contentEdits} · estimated care hours: {careHours}",
+            "Suggested monthly fee: {monthlyFee} (base $59 + {extraHours} extra hours)",
+            "Annual care budget: {annualFee}"
+          ],
+          "footer": "Estimate only. The monthly fee and task list are confirmed in the written scope; care is month to month with no auto-renewal."
+        }
+      }
+    },
+    {
+      "slug": "page-weight-budget",
+      "name": "Page Weight & Speed Budget Calculator",
+      "navLabel": "Page Speed Budget",
+      "navHint": "Weight, LCP and image budget",
+      "cardTitle": "Page Weight & Speed Budget Calculator",
+      "cardDescription": "Estimate page weight, LCP on a real connection and the largest hero image that still fits your speed target.",
+      "cardCta": "Check a page budget",
+      "icon": "gauge",
+      "seoTitle": "WordPress Page Weight & LCP Budget Calculator (Free) | SiteCaretaker",
+      "seoDescription": "Free page speed budget calculator: enter hero and image weights, scripts, CSS, fonts, server delay and connection speed to estimate page weight, LCP and a hero image budget.",
+      "eyebrow": "Free speed planning tool",
+      "heroTitle": "Page Weight & Speed Budget Calculator",
+      "heroLead": "Set a page weight and LCP budget before redesigning the site, then see whether the hero image fits.",
+      "metaPills": [
+        "No sign-up",
+        "LCP + page weight",
+        "Works on mobile"
+      ],
+      "intro": "Speed conversations get vague because every asset is described as light. This calculator adds up the real transfer weights, estimates LCP on a chosen connection and reports the largest hero image that still fits the target. Use it to brief a developer or to test a quote for a speed review.",
+      "formulaTitle": "How the speed budget is estimated",
+      "formulaLead": "The model uses transfer weight, a simple connection rate, server delay and a small third-party allowance. It is a planning check, not a replacement for field data.",
+      "formulas": [
+        {
+          "label": "Page weight",
+          "code": "Hero image + Other images + Scripts + CSS and fonts",
+          "note": "Use compressed transfer sizes from the network panel, not file sizes on disk."
+        },
+        {
+          "label": "Transfer rate",
+          "code": "Connection Mbps × 125 × 0.8",
+          "note": "The 0.8 factor accounts for protocol and connection overhead."
+        },
+        {
+          "label": "LCP estimate",
+          "code": "Server delay ÷ 1000 + Hero transfer + 0.25 render + (Third parties × 0.03)",
+          "note": "The hero image is treated as the largest contentful element."
+        },
+        {
+          "label": "Hero image budget",
+          "code": "(Target LCP − Server delay − Render − Third-party time) × Transfer rate",
+          "note": "The current hero image is compared with this budget."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Page weight",
+            "240 + 860 + 310 + 210",
+            "1,620 KB"
+          ],
+          [
+            "Transfer rate",
+            "1.6 Mbps × 125 × 0.8",
+            "160 KB/s"
+          ],
+          [
+            "Hero transfer",
+            "240 KB ÷ 160 KB/s",
+            "1.50 s"
+          ],
+          [
+            "LCP estimate",
+            "0.70 server + 1.50 hero + 0.25 render + 0.18 third party",
+            "2.63 s"
+          ],
+          [
+            "LCP margin",
+            "2.50 target − 2.63 estimate",
+            "−0.13 s"
+          ],
+          [
+            "Hero image budget",
+            "(2.50 − 0.70 − 0.25 − 0.18) × 160",
+            "219 KB"
+          ],
+          [
+            "Requests",
+            "8 base + ceil(1,620 ÷ 140) + 6 × 2",
+            "32 requests"
+          ],
+          [
+            "Full load estimate",
+            "0.70 + 10.13 transfer + 0.32 request overhead + 0.30 third party",
+            "11.45 s"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a page speed budget before a rebuild",
+      "steps": [
+        "Measure the current page in the browser network panel with cache disabled and record transfer sizes for the hero image, all other images, scripts, CSS and fonts.",
+        "Choose the connection you expect most visitors to use. Mobile 4G is a useful default for local service businesses; use a faster line only if your audience really has it.",
+        "Enter the server response time from a speed test. A slow host adds to LCP before a single image loads.",
+        "Count third-party scripts and embeds that load on the page. Each one adds requests, main-thread work and a small delay allowance.",
+        "Compare the hero image with the budget. If it is over, resize or compress the hero first, because it is usually the single fastest LCP win."
+      ],
+      "notes": [
+        {
+          "heading": "The hero image is the LCP bill",
+          "body": "On most service pages the largest contentful element is the hero image or the headline beside it. A 240 KB hero on a mobile connection can take 1.5 seconds just to transfer, before the server delay and render work. Resizing the hero to the size it actually displays and serving WebP or AVIF usually moves LCP more than swapping a caching plugin. Set the budget before the design is approved, not after launch."
+        },
+        {
+          "heading": "Why page weight still matters on fast connections",
+          "body": "A fiber connection hides a heavy page, but phones on the train do not. Page weight is also a proxy for the main-thread work that comes with scripts and third-party embeds. A lighter page is easier to update, cheaper to host and less likely to break when a plugin adds another banner. The full-load estimate in this tool is intentionally conservative so it surfaces risk early."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why is my LCP estimate different from PageSpeed Insights?",
+          "a": "This tool uses a simple transfer model and treats the hero image as the LCP element. Real LCP depends on the actual browser, network conditions, render-blocking CSS and server load. Use the estimate for planning and confirm the result with field data after the changes go live."
+        },
+        {
+          "q": "What counts as a good LCP target?",
+          "a": "A common mobile target is 2.5 seconds or less for the 75th percentile of visits. Use the target field to match the standard you are aiming for and remember a good average can still hide a slow group of visitors."
+        },
+        {
+          "q": "Does a speed review change the site?",
+          "a": "The $99 speed review is a written diagnostic. It reports the heaviest assets, the LCP bottleneck and the three highest-impact fixes. Implementation is a separate scoped task if you want the work done, or your own developer can use the report."
+        }
+      ],
+      "calc": {
+        "title": "Page Weight & Speed Budget Calculator",
+        "subtitle": "Asset weights and connection speed to LCP, page weight and hero budget.",
+        "kicker": "Speed budget",
+        "note": "Use compressed transfer sizes from the network panel. The estimate flags risk; confirm with real field data.",
+        "presets": [
+          {
+            "key": "mobile-service-page",
+            "label": "Mobile service page",
+            "values": {
+              "heroImageKb": 240,
+              "otherImagesKb": 860,
+              "scriptKb": 310,
+              "cssFontKb": 210,
+              "thirdPartyRequests": 6,
+              "serverDelayMs": 700,
+              "targetLcp": 2.5,
+              "networkMbps": "1.6"
+            }
+          },
+          {
+            "key": "optimized-landing",
+            "label": "Optimized landing page",
+            "values": {
+              "heroImageKb": 110,
+              "otherImagesKb": 420,
+              "scriptKb": 180,
+              "cssFontKb": 140,
+              "thirdPartyRequests": 2,
+              "serverDelayMs": 350,
+              "targetLcp": 2.5,
+              "networkMbps": "5"
+            }
+          },
+          {
+            "key": "heavy-local-page",
+            "label": "Heavy local page",
+            "values": {
+              "heroImageKb": 480,
+              "otherImagesKb": 1500,
+              "scriptKb": 520,
+              "cssFontKb": 250,
+              "thirdPartyRequests": 12,
+              "serverDelayMs": 1100,
+              "targetLcp": 2.5,
+              "networkMbps": "5"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "heroImageKb",
+            "label": "Hero image weight",
+            "type": "number",
+            "default": 240,
+            "min": 0,
+            "step": 10,
+            "unit": "KB"
+          },
+          {
+            "key": "otherImagesKb",
+            "label": "Other image weight",
+            "type": "number",
+            "default": 860,
+            "min": 0,
+            "step": 10,
+            "unit": "KB"
+          },
+          {
+            "key": "scriptKb",
+            "label": "Script weight",
+            "type": "number",
+            "default": 310,
+            "min": 0,
+            "step": 10,
+            "unit": "KB"
+          },
+          {
+            "key": "cssFontKb",
+            "label": "CSS + font weight",
+            "type": "number",
+            "default": 210,
+            "min": 0,
+            "step": 10,
+            "unit": "KB"
+          },
+          {
+            "key": "thirdPartyRequests",
+            "label": "Third-party requests",
+            "type": "number",
+            "default": 6,
+            "min": 0,
+            "max": 40,
+            "step": 1
+          },
+          {
+            "key": "serverDelayMs",
+            "label": "Server delay",
+            "type": "number",
+            "default": 700,
+            "min": 0,
+            "max": 4000,
+            "step": 50,
+            "unit": "ms"
+          },
+          {
+            "key": "targetLcp",
+            "label": "Target LCP",
+            "type": "range",
+            "default": 2.5,
+            "min": 1,
+            "max": 5,
+            "step": 0.1,
+            "unit": "s"
+          },
+          {
+            "key": "networkMbps",
+            "label": "Connection speed",
+            "type": "select",
+            "default": "1.6",
+            "options": [
+              {
+                "value": "1.6",
+                "label": "Mobile 4G (1.6 Mbps)"
+              },
+              {
+                "value": "5",
+                "label": "Standard broadband (5 Mbps)"
+              },
+              {
+                "value": "20",
+                "label": "Fast broadband (20 Mbps)"
+              },
+              {
+                "value": "50",
+                "label": "Fiber (50 Mbps)"
+              }
+            ]
+          }
+        ],
+        "compute": "var hero=Math.max(0,Number(v.heroImageKb));var images=Math.max(0,Number(v.otherImagesKb));var scripts=Math.max(0,Number(v.scriptKb));var cssFont=Math.max(0,Number(v.cssFontKb));var third=Math.max(0,Math.round(Number(v.thirdPartyRequests)));var delay=Math.max(0,Number(v.serverDelayMs));var target=Math.max(0.5,Number(v.targetLcp));var mbps=Math.max(0.5,Number(v.networkMbps));var kbps=mbps*125*0.8;var pageWeight=hero+images+scripts+cssFont;var totalRequests=8+Math.ceil(pageWeight/140)+third*2;var lcp=delay/1000+hero/kbps+0.25+third*0.03;var load=delay/1000+pageWeight/kbps+totalRequests*0.01+third*0.05;var imageBudget=Math.max(0,(target-delay/1000-0.25-third*0.03)*kbps);var marginSec=target-lcp;var status=lcp<=target?'Within LCP budget':(lcp<=target*1.2?'Close to budget':'Over LCP budget');var overBy=Math.max(0,hero-imageBudget);return {pageWeightKb:pageWeight,estimatedLcp:lcp,imageBudgetKb:imageBudget,lcpStatus:status,estimatedLoad:load,totalRequests:totalRequests,heroImageKb:hero,otherImagesKb:images,scriptKb:scripts,cssFontKb:cssFont,marginSec:marginSec,overBy:overBy};",
+        "results": [
+          {
+            "key": "pageWeightKb",
+            "label": "Page weight",
+            "format": "number",
+            "digits": 0,
+            "sub": "Hero, images, scripts, CSS and fonts"
+          },
+          {
+            "key": "estimatedLcp",
+            "label": "Estimated LCP",
+            "format": "number",
+            "digits": 2,
+            "sub": "Seconds on the selected connection"
+          },
+          {
+            "key": "imageBudgetKb",
+            "label": "Hero image budget",
+            "format": "number",
+            "digits": 0,
+            "sub": "Largest hero file that fits the target"
+          },
+          {
+            "key": "lcpStatus",
+            "label": "LCP status",
+            "format": "text",
+            "sub": "Server delay, hero transfer and third-party time"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "estimatedLoad",
+            "label": "Estimated full load (s)",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "totalRequests",
+            "label": "Estimated requests",
+            "format": "integer"
+          },
+          {
+            "key": "heroImageKb",
+            "label": "Hero image (KB)",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "otherImagesKb",
+            "label": "Other images (KB)",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "scriptKb",
+            "label": "Scripts (KB)",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "cssFontKb",
+            "label": "CSS + fonts (KB)",
+            "format": "number",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.estimatedLcp > v.targetLcp",
+            "level": "warn",
+            "text": "The estimated LCP is over target. Compress or resize the hero image first, then check the server response time."
+          },
+          {
+            "when": "m.heroImageKb > m.imageBudgetKb",
+            "level": "warn",
+            "text": "The current hero image is larger than the budget for this target. Serve a smaller, correctly sized file rather than relying on lazy loading for the hero."
+          },
+          {
+            "when": "v.thirdPartyRequests > 8",
+            "level": "info",
+            "text": "More than eight third-party requests is a lot for a small service page. Review chat widgets, maps, review feeds and tracking tags."
+          },
+          {
+            "when": "m.estimatedLcp <= v.targetLcp",
+            "level": "ok",
+            "text": "The page fits the LCP budget on paper. Confirm with mobile field data after launch, not only a desktop test."
+          }
+        ],
+        "copy": {
+          "title": "SITECARETAKER — PAGE SPEED BUDGET",
+          "lines": [
+            "Weight: {pageWeightKb} KB across {totalRequests} requests · connection {networkMbps} Mbps",
+            "Server delay: {serverDelayMs} ms · third-party requests: {thirdPartyRequests}",
+            "Estimated LCP: {estimatedLcp} s against a {targetLcp} s target ({lcpStatus})",
+            "Hero image budget for the target: {imageBudgetKb} KB · current hero: {heroImageKb} KB",
+            "Estimated full page load: {estimatedLoad} s"
+          ],
+          "footer": "Browser estimate only. Measure the live page with field data before changing the theme or plugins."
+        }
+      }
+    },
+    {
+      "slug": "launch-qa-scorer",
+      "name": "WordPress Pre-Launch QA Readiness Scorer",
+      "navLabel": "Launch QA Scorer",
+      "navHint": "Weighted go-live checklist",
+      "cardTitle": "WordPress Pre-Launch QA Readiness Scorer",
+      "cardDescription": "Score the ten launch checks that usually break a WordPress site, with a readiness percentage and fix-time estimate.",
+      "cardCta": "Score a launch",
+      "icon": "check",
+      "seoTitle": "WordPress Pre-Launch QA Readiness Scorer (Free) | SiteCaretaker",
+      "seoDescription": "Free WordPress launch checklist scorer: weight forms, SSL, backups, SEO, speed, accessibility, analytics and redirects to get readiness, gaps and estimated fix hours.",
+      "eyebrow": "Free launch tool",
+      "heroTitle": "WordPress Pre-Launch QA Readiness Scorer",
+      "heroLead": "Score the critical launch checks, see the gaps and estimate the work left before go-live.",
+      "metaPills": [
+        "No sign-up",
+        "Weighted checklist",
+        "Works on mobile"
+      ],
+      "intro": "A WordPress launch rarely fails because of the homepage design. It fails on a form that never sends, a backup that was never restored, a redirect map that was never built or a search engine setting left in staging mode. This scorer weights ten common checks and adds open-issue time so you can decide whether launch can proceed.",
+      "formulaTitle": "How the launch readiness score works",
+      "formulaLead": "Each check carries a weight that sums to 100. Missing checks reduce the score, open issues add a capped penalty, and the remaining gaps become an estimated fix-time list.",
+      "formulas": [
+        {
+          "label": "Checklist score",
+          "code": "100 − Missing check weights − Min(20, Open issues × 4)",
+          "note": "SSL, forms, backups and speed carry the heaviest weights."
+        },
+        {
+          "label": "Open gaps",
+          "code": "Count of unchecked launch checks",
+          "note": "Each gap is treated as 1.5 hours of checklist work before any issue-specific fix."
+        },
+        {
+          "label": "Fix-time estimate",
+          "code": "Gaps × 1.5 + Open issues × Hours per issue",
+          "note": "Use it to decide whether launch moves or the date stays."
+        },
+        {
+          "label": "Launch decision",
+          "code": "Ready at 90%+, nearly ready at 70–89%, hold below 70%",
+          "note": "A high score still needs a final smoke test on the live domain."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Checklist weight",
+            "Ten checks weighted from 8 to 12",
+            "100 points"
+          ],
+          [
+            "Missing checklist weight",
+            "Speed 12 + redirects 8",
+            "20 points"
+          ],
+          [
+            "Open issue penalty",
+            "2 open issues × 4, capped at 20",
+            "8 points"
+          ],
+          [
+            "Readiness score",
+            "100 − 20 − 8",
+            "72%"
+          ],
+          [
+            "Open gaps",
+            "Unchecked items on the list",
+            "2 gaps"
+          ],
+          [
+            "Checklist fix time",
+            "2 gaps × 1.5 h",
+            "3.0 h"
+          ],
+          [
+            "Open issue time",
+            "2 issues × 2.0 h",
+            "4.0 h"
+          ],
+          [
+            "Total fix estimate",
+            "3.0 + 4.0",
+            "7.0 h"
+          ]
+        ]
+      },
+      "howToTitle": "How to run the pre-launch QA score",
+      "steps": [
+        "Test every form on the live staging URL and confirm the notification email arrives in the real inbox, not only the database.",
+        "Check SSL, the HTTPS redirect and the 301 map for every old URL that had traffic or backlinks.",
+        "Restore one backup to a separate location and open the homepage, a form and the login page from the restored copy.",
+        "Run a mobile speed report on the three most important pages and record LCP and page weight.",
+        "Tick only the checks that have evidence. Add remaining open issues and the realistic hours each one needs."
+      ],
+      "notes": [
+        {
+          "heading": "Evidence beats a green tick",
+          "body": "A launch checklist is only useful if each tick has evidence: a test submission ID, a redirect status code, a restore log or a speed report screenshot. That evidence is what turns a vague promise into a scope item. When a client asks whether the site is ready, the answer should point to the check, the owner and the date it was verified."
+        },
+        {
+          "heading": "Hold launch or accept risk in writing",
+          "body": "Sometimes a launch date cannot move, and one low-weight check remains open. That is a business decision, not a technical one. Name the open item, the worst realistic consequence and the person who accepts it. High-weight items such as forms, SSL, backups and speed should not be accepted casually; a broken form on launch day is much more expensive than a short delay."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What score is good enough to launch?",
+          "a": "Use 90% or higher as ready after a final smoke test, 70–89% as nearly ready with a short fix list, and below 70% as hold. The weights matter more than the total: a missing forms test or untested backup should block launch even if lower-weight items are complete."
+        },
+        {
+          "q": "Why are open issues counted twice?",
+          "a": "An unchecked item means the check has not been done. An open issue means a problem has already been found. Both consume time, so the score penalizes open issues and the fix estimate adds hours per issue on top of the checklist work."
+        },
+        {
+          "q": "Can this scorer replace a full QA pass?",
+          "a": "No. It is a prioritized readiness check for the issues that most often break a small WordPress launch. A larger or e-commerce site still needs checkout testing, role testing, legal-page review and a content proofread before launch."
+        }
+      ],
+      "calc": {
+        "title": "WordPress Pre-Launch QA Readiness Scorer",
+        "subtitle": "Ten weighted launch checks to a readiness score and fix estimate.",
+        "kicker": "Launch readiness",
+        "note": "Tick a check only when there is evidence. Open issues add time on top of the checklist gaps.",
+        "presets": [
+          {
+            "key": "core-ready",
+            "label": "Core site · two gaps",
+            "values": {
+              "ssl": true,
+              "backups": true,
+              "forms": true,
+              "seo": true,
+              "searchVisibility": true,
+              "speed": false,
+              "accessibility": true,
+              "analytics": true,
+              "security": true,
+              "redirects": false,
+              "openIssues": 2,
+              "hoursPerIssue": 2
+            }
+          },
+          {
+            "key": "store-launch",
+            "label": "Store launch · nearly ready",
+            "values": {
+              "ssl": true,
+              "backups": true,
+              "forms": true,
+              "seo": true,
+              "searchVisibility": true,
+              "speed": true,
+              "accessibility": false,
+              "analytics": true,
+              "security": true,
+              "redirects": false,
+              "openIssues": 1,
+              "hoursPerIssue": 2.5
+            }
+          },
+          {
+            "key": "prep-week",
+            "label": "Prep week · hold launch",
+            "values": {
+              "ssl": true,
+              "backups": false,
+              "forms": false,
+              "seo": false,
+              "searchVisibility": false,
+              "speed": false,
+              "accessibility": false,
+              "analytics": false,
+              "security": false,
+              "redirects": false,
+              "openIssues": 6,
+              "hoursPerIssue": 3
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "ssl",
+            "label": "SSL certificate and HTTPS redirects",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "backups",
+            "label": "Backup restored and checked",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "forms",
+            "label": "Forms tested end to end",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "seo",
+            "label": "Titles, meta and sitemap checked",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "searchVisibility",
+            "label": "Search engines allowed on live site",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "speed",
+            "label": "Mobile Core Web Vitals checked",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "accessibility",
+            "label": "Keyboard and alt-text check",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "analytics",
+            "label": "Analytics and consent verified",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "security",
+            "label": "Updates and login hardening done",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "redirects",
+            "label": "301 redirect map tested",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "openIssues",
+            "label": "Open issues found",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 30,
+            "step": 1
+          },
+          {
+            "key": "hoursPerIssue",
+            "label": "Hours per open issue",
+            "type": "number",
+            "default": 2,
+            "min": 0.25,
+            "max": 12,
+            "step": 0.25,
+            "unit": "h"
+          }
+        ],
+        "compute": "var w={ssl:10,backups:10,forms:12,seo:10,searchVisibility:8,speed:12,accessibility:10,analytics:8,security:12,redirects:8};var keys=['ssl','backups','forms','seo','searchVisibility','speed','accessibility','analytics','security','redirects'];var missing=0;var gaps=0;for(var i=0;i<keys.length;i++){var k=keys[i];if(!v[k]){missing+=w[k];gaps++;}}var issues=Math.max(0,Math.round(Number(v.openIssues)));var perIssue=Math.max(0.25,Number(v.hoursPerIssue));var penalty=Math.min(20,issues*4);var readiness=Math.max(0,100-missing-penalty);var fixHours=gaps*1.5+issues*perIssue;var decision=readiness>=90?'Ready to launch after a final smoke test':(readiness>=70?'Nearly ready — close the open gaps first':'Hold launch until critical checks pass');var criticalMissing=(!v.ssl?1:0)+(!v.forms?1:0)+(!v.backups?1:0)+(!v.speed?1:0);return {readinessPct:readiness,openGaps:gaps,fixHours:fixHours,launchDecision:decision,missingWeight:missing,passedChecks:keys.length-gaps,issuePenalty:penalty,criticalMissing:criticalMissing,openIssues:issues};",
+        "results": [
+          {
+            "key": "readinessPct",
+            "label": "Launch readiness",
+            "format": "percent",
+            "digits": 0,
+            "sub": "Checklist weight minus open-issue penalty"
+          },
+          {
+            "key": "openGaps",
+            "label": "Open checklist gaps",
+            "format": "integer",
+            "sub": "Unchecked items on the launch list"
+          },
+          {
+            "key": "fixHours",
+            "label": "Estimated fix time",
+            "format": "number",
+            "digits": 1,
+            "sub": "Checklist work plus open issues"
+          },
+          {
+            "key": "launchDecision",
+            "label": "Launch decision",
+            "format": "text",
+            "sub": "Based on the weighted score"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "missingWeight",
+            "label": "Missing checklist weight",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "passedChecks",
+            "label": "Passed checks",
+            "format": "integer"
+          },
+          {
+            "key": "issuePenalty",
+            "label": "Open-issue penalty",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "criticalMissing",
+            "label": "Critical checks missing",
+            "format": "integer"
+          },
+          {
+            "key": "openIssues",
+            "label": "Open issues logged",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.readinessPct < 70",
+            "level": "warn",
+            "text": "The site is not ready for launch. Fix the missing critical checks first and rerun the score before agreeing a date."
+          },
+          {
+            "when": "!v.backups",
+            "level": "warn",
+            "text": "Backups are unchecked. Restore one copy to a separate location before launch; an untested backup is not a backup."
+          },
+          {
+            "when": "!v.forms",
+            "level": "warn",
+            "text": "Forms are unchecked. Send a real test through every form and confirm the notification mailbox receives it."
+          },
+          {
+            "when": "m.readinessPct >= 90",
+            "level": "ok",
+            "text": "The score is launch-ready on paper. Run one final smoke test on the live domain and keep the evidence with the written scope."
+          }
+        ],
+        "copy": {
+          "title": "SITECARETAKER — LAUNCH QA SCORE",
+          "lines": [
+            "Checklist readiness: {readinessPct} · passed checks: {passedChecks} of 10",
+            "Open gaps: {openGaps} · critical gaps: {criticalMissing} · open issues logged: {openIssues}",
+            "Estimated fix time: {fixHours} hours",
+            "Launch decision: {launchDecision}"
+          ],
+          "footer": "Run this score before launch and again after fixes. A written scope should list any accepted risk before the site goes live."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "wordpress maintenance plan for small business",
+    "wordpress care plan pricing",
+    "wordpress speed audit service",
+    "small business wordpress build quote",
+    "wordpress monthly support plan",
+    "wordpress site audit for service business",
+    "wordpress website build cost estimator",
+    "wordpress care plan scope checklist",
+    "wordpress core web vitals audit",
+    "wordpress plugin update management service",
+    "wordpress pre launch checklist",
+    "wordpress maintenance plan no contract",
+    "wordpress migration and care package",
+    "wordpress site launch qa checklist",
+    "wordpress care plan month to month"
+  ],
+  "guides": [
+    "wordpress-care-plan-scope-checklist",
+    "wordpress-launch-speed-audit-guide"
+  ]
+}
