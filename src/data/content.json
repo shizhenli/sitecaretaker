@@ -6,7 +6,7 @@
   "tagline": "Scoped WordPress Build, Care & Speed Audits",
   "siteUrl": "https://sitecaretaker.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 59,
   "checkoutUrl": "mailto:lshizhen56@gmail.com?subject=WordPress%20Scoped%20Service%20Inquiry",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1970,5 +1970,7 @@
   "guides": [
     "wordpress-care-plan-scope-checklist",
     "wordpress-launch-speed-audit-guide"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
